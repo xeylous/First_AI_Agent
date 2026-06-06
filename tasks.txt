@@ -1,0 +1,9 @@
+Update the homepage UI
+reply to customer support tickets
+Write the Monthly newsletter
+Fix login bug
+Clean up unused AWS buckets
+Post Intagram update from product launch
+Backup the database
+Reasearch competitor pricing
+Schedule team standup
